@@ -1,4 +1,5 @@
 <script setup lang="ts">
+const release = useRuntimeConfig().public.release.name
 useHead({ title: 'Nuxt Test | Knecht' })
 
 // Forward the host headers so the server route sees the hostname the page was
